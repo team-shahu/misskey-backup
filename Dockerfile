@@ -21,7 +21,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o misskey-backup .
 
 # 実行ステージ
 # pg18クライアント同梱の公式イメージを使いedgeリポジトリ依存を排除
-FROM postgres:18-alpine
+FROM postgres:19-alpine
 
 # redisパッケージでredis-cli/redis-check-rdbを同梱
 RUN apk add --no-cache ca-certificates tzdata zstd curl redis
